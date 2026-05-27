@@ -1,0 +1,8 @@
+{
+  "ig_session_id": "YOUR_SESSIONID_COOKIE",
+  "ig_csrftoken": "YOUR_CSRFTOKEN_COOKIE",
+  "ig_user_id": "YOUR_DS_USER_ID_COOKIE",
+  "notion_token": "ntn_YOUR_NOTION_TOKEN",
+  "notion_database_id": "YOUR_NOTION_DATABASE_ID",
+  "collections_filter": ["Content Ideas", "Inspiration"]
+}
